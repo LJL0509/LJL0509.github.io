@@ -1,4 +1,4 @@
-# 佳乐个人网站维护说明书
+# Jale 个人网站维护说明书
 
 这份说明给以后自己更新网站用。
 
@@ -386,7 +386,7 @@ HTML 负责页面内容和结构。
 举个例子：
 
 ```html
-<h2>你好，我是佳乐。</h2>
+<h2>你好，我是 Jale。</h2>
 <p>我热衷于好好生活，也喜欢做一些让自己开心、幸福的事。</p>
 ```
 
@@ -492,14 +492,14 @@ about.html
 如果你想改自我介绍，找到：
 
 ```html
-<h2>你好，我是佳乐。</h2>
+<h2>你好，我是 Jale。</h2>
 <p>我热衷于好好生活，也喜欢做一些让自己开心、幸福的事。</p>
 ```
 
 可以改成：
 
 ```html
-<h2>你好，我是佳乐。</h2>
+<h2>你好，我是 Jale。</h2>
 <p>我喜欢认真生活，也喜欢把一些普通但开心的事情留下来。</p>
 ```
 
@@ -756,7 +756,7 @@ js/site.js
 ```js
 footer.innerHTML = `
   <footer class="site-footer shell">
-    <p>佳乐的自我记录站</p>
+    <p>Jale 的自我记录站</p>
     <p>让自己开心是美好生活的答案。</p>
     <div class="footer-links">
       <a href="https://github.com/LJL0509" target="_blank" rel="noreferrer">GitHub</a>

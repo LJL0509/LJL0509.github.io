@@ -1,4 +1,4 @@
-﻿const page = document.body.dataset.page || "home";
+const page = document.body.dataset.page || "home";
 
 const navigation = [
   { id: "home", label: "首页", href: "index.html" },
@@ -13,9 +13,9 @@ const footer = document.getElementById("siteFooter");
 
 header.innerHTML = `
   <header class="site-header shell">
-    <a class="wordmark" href="index.html" aria-label="佳乐的记录站首页">
+    <a class="wordmark" href="index.html" aria-label="Jale 的记录站首页">
       <span class="wordmark-dot" aria-hidden="true"></span>
-      佳乐的记录站
+      Jale 的记录站
     </a>
     <nav class="main-nav" aria-label="主要导航">
       ${navigation
@@ -30,7 +30,7 @@ header.innerHTML = `
 
 footer.innerHTML = `
   <footer class="site-footer shell">
-    <p>佳乐的自我记录站</p>
+    <p>Jale 的自我记录站</p>
     <p>让自己开心是美好生活的答案。</p>
     <div class="footer-links">
       <a href="https://github.com/LJL0509" target="_blank" rel="noreferrer">GitHub</a>

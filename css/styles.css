@@ -218,17 +218,22 @@ p { line-height: 1.82; }
   src: url('../assets/fonts/ma-shan-zheng-quote.ttf') format('truetype');
   font-display: swap;
 }
-.insight { container-type: inline-size; text-align: center; }
-.insight h2 { margin-bottom: 28px; font-size: 1rem; letter-spacing: 0; }
+.insight.section-rule {
+  display: grid;
+  place-content: center;
+  min-height: 100vh;
+  min-height: 100svh;
+  padding-block: 2rem;
+  text-align: center;
+  container-type: inline-size;
+}
+.insight h2 { margin: 0 0 2rem; font-size: 1.25rem; letter-spacing: 0; }
 .insight blockquote {
-  margin: 0 auto;
-  max-width: 9em;
-  font: 400 2rem/1.35 'Ma Shan Zheng', 'KaiTi', 'STKaiti', serif;
-  font-size: min(11cqi, 6rem);
-  text-align: left;
+  margin: 0;
+  font: 400 2rem/1.32 'Ma Shan Zheng', 'KaiTi', 'STKaiti', serif;
+  font-size: min(13.8cqi, 9rem, 26svh);
 }
 .insight span { display: block; white-space: nowrap; }
-.insight span + span { padding-left: 1.5em; }
 .insight em { font-style: normal; color: var(--red); }
 .time-view-section {
   display: grid;
